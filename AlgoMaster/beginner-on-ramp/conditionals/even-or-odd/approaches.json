@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "platform": "AlgoMaster",
+  "problemId": "even-or-odd",
+  "solutions": [
+    {
+      "language": "python",
+      "filename": "solution.py",
+      "approachName": "Approach 3",
+      "exactFingerprint": "7eefaaeda494e10a2596bd25d31203788fe0d6722d9ef8d29d5ee601d731fc90",
+      "astFingerprint": "db4ba7c817273e33fe2b481b849bbfbeeaf6812b480a7c0f910e43c1efde625d",
+      "astStatus": "parsed",
+      "createdAt": "2026-12-28T08:55:52.773Z"
+    }
+  ]
+}
