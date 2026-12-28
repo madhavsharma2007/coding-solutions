@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "platform": "AlgoMaster",
+  "problemId": "positive-negative-or-zero",
+  "solutions": [
+    {
+      "language": "python",
+      "filename": "solution.py",
+      "approachName": "Approach 2",
+      "exactFingerprint": "b1aefdef8c6a26c393cb2c002a6e877923432ca39c7f988483c558e189ff9cac",
+      "astFingerprint": "2b0259f8e41653e73b16c196ff82c86db310c156587ffcfcb8b8d02273bfb568",
+      "astStatus": "parsed",
+      "createdAt": "2026-12-28T09:20:09.040Z"
+    }
+  ]
+}
