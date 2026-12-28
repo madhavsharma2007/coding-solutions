@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "platform": "AlgoMaster",
+  "problemId": "leap-year-check",
+  "solutions": [
+    {
+      "language": "python",
+      "filename": "solution.py",
+      "approachName": "Approach 2",
+      "exactFingerprint": "3e139cfcbb9824c4fe1862393317116bb09f50fb4b6399e999834a1ab7f24ec0",
+      "astFingerprint": "364aca93503b263f8c2c437c175f46398c0e0352a69c30e8a30d3749823eb724",
+      "astStatus": "parsed",
+      "createdAt": "2026-12-28T13:34:34.560Z"
+    }
+  ]
+}
