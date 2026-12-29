@@ -35,20 +35,15 @@ Explanation: The odd numbers between 8 and 10 are [9].
 ## Solution
 
 **Language:** Python  
-**Runtime:** 21 ms  
-**Memory:** 12.3 MB  
-**Submitted:** 2026-12-29T10:04:57.099Z  
+**Runtime:** 12 ms (beats 98.04%)  
+**Memory:** 12.3 MB (beats 16.50%)  
+**Submitted:** 2026-12-29T10:07:08.485Z  
 
 ```py
 class Solution(object):
     def countOdds(self, low, high):
-        count = 0
-        for i in range(low,high+1):
-            if i % 2 != 0:
-                count+= 1
-        return count
+        return (high - low) // 2 + (1 if low % 2 != 0 or high % 2 != 0 else 0)
 
-        
 ```
 
 ---
