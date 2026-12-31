@@ -50,9 +50,9 @@ Explanation: Since 2 is neither the maximum nor the minimum value in nums, it is
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0 ms  
-**Memory:** 12.1 MB  
-**Submitted:** 2026-12-31T16:20:51.741Z  
+**Runtime:** 22 ms (beats 49.03%)  
+**Memory:** 12.4 MB (beats 13.11%)  
+**Submitted:** 2026-12-31T16:20:57.505Z  
 
 ```py
 class Solution(object):
@@ -62,7 +62,7 @@ class Solution(object):
         for i in  nums:
             if (i != a and i !=b):
                 return i
-            return -1
+        return -1
                 
         
 ```
