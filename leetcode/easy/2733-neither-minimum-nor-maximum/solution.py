@@ -5,6 +5,6 @@ class Solution(object):
         for i in  nums:
             if (i != a and i !=b):
                 return i
-            return -1
+        return -1
                 
         
