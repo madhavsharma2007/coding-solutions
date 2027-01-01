@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "platform": "AlgoMaster",
+  "problemId": "count-digits",
+  "solutions": [
+    {
+      "language": "python",
+      "filename": "solution.py",
+      "approachName": "Approach 4",
+      "exactFingerprint": "e16d5546d74b91b673193a5cb4fb439d999c55f00a0b72b6897f852d89b9558b",
+      "astFingerprint": "e75af305d0e9b6e59255a4d99128c283a9e19d1423b097af08c276353a596b78",
+      "astStatus": "parsed",
+      "createdAt": "2027-01-01T17:21:02.464Z"
+    }
+  ]
+}
