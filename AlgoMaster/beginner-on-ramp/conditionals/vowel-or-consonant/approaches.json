@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "platform": "AlgoMaster",
+  "problemId": "vowel-or-consonant",
+  "solutions": [
+    {
+      "language": "python",
+      "filename": "solution.py",
+      "approachName": "Approach 3",
+      "exactFingerprint": "f96b7167a55d8521540b73675b19144eb766767f9a54df57e1f03f2c21631a88",
+      "astFingerprint": "1727624f7efa8008c19e5362b9f71340a7a8de881340150bdaaf53f7b7887403",
+      "astStatus": "parsed",
+      "createdAt": "2027-01-01T17:07:41.011Z"
+    }
+  ]
+}
