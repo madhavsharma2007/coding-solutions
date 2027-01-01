@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "platform": "AlgoMaster",
+  "problemId": "print-primes-up-to-n",
+  "solutions": [
+    {
+      "language": "python",
+      "filename": "solution.py",
+      "approachName": "Approach 3",
+      "exactFingerprint": "7676db0441360bf3818331756954b9a695c369b3c4b09a891eb0d62cede23608",
+      "astFingerprint": "807f0ce231d4a504fd18e34be1ea058d5a4d5388ae16dcf41f3640813be3b53e",
+      "astStatus": "parsed",
+      "createdAt": "2027-01-01T18:01:09.033Z"
+    }
+  ]
+}
