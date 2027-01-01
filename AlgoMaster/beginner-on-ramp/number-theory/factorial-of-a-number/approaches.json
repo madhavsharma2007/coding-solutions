@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "platform": "AlgoMaster",
+  "problemId": "factorial-of-a-number",
+  "solutions": [
+    {
+      "language": "python",
+      "filename": "solution.py",
+      "approachName": "Approach 3",
+      "exactFingerprint": "ae1cbc065ae2f78898b7d9d77349ef7ebe6fef3ce71f820606e2688d6f17d0b9",
+      "astFingerprint": "241f14bec6f1097720e5baa0cf31560946d47c42157c0b793a76ccb5da0e770f",
+      "astStatus": "parsed",
+      "createdAt": "2027-01-01T17:25:49.468Z"
+    }
+  ]
+}
