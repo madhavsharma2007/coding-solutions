@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "platform": "AlgoMaster",
+  "problemId": "sum-of-array-elements",
+  "solutions": [
+    {
+      "language": "python",
+      "filename": "solution.py",
+      "approachName": "Approach 2",
+      "exactFingerprint": "44ceeabd24e96d651326115d3d2c8e300731f3efec9689dadeba9407a95caa6c",
+      "astFingerprint": "874d6467111b392e20d37b22ab05af80af6d19f11ec5846154f2929389685756",
+      "astStatus": "parsed",
+      "createdAt": "2027-01-01T17:26:44.821Z"
+    }
+  ]
+}
