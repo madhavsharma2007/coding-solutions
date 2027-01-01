@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "platform": "AlgoMaster",
+  "problemId": "second-largest-element",
+  "solutions": [
+    {
+      "language": "python",
+      "filename": "solution.py",
+      "approachName": "Approach 3",
+      "exactFingerprint": "aaafbf3d6d7c621a9deebe592dd3bffe3c8a9680c968cfd57df75cc95695f5f2",
+      "astFingerprint": "56fe00a7db5d80871e7ce46b146c9607b68f099715a7dbd81a25e9d19d87be4e",
+      "astStatus": "parsed",
+      "createdAt": "2027-01-01T17:37:26.066Z"
+    }
+  ]
+}
