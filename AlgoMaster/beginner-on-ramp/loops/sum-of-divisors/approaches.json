@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "platform": "AlgoMaster",
+  "problemId": "sum-of-divisors",
+  "solutions": [
+    {
+      "language": "python",
+      "filename": "solution.py",
+      "approachName": "Approach 3",
+      "exactFingerprint": "09b15072ced387df08b6640e07da42971022f376324819ea8a14c220092f60b5",
+      "astFingerprint": "bc648dca8b3610e9d882c7535f490cc25d34bc6caaf8aa7369aa91a73b31d2d3",
+      "astStatus": "parsed",
+      "createdAt": "2027-01-01T17:23:01.960Z"
+    }
+  ]
+}
