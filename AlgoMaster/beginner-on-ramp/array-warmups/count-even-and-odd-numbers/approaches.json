@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "platform": "AlgoMaster",
+  "problemId": "count-even-and-odd-numbers",
+  "solutions": [
+    {
+      "language": "python",
+      "filename": "solution.py",
+      "approachName": "Approach 2",
+      "exactFingerprint": "4181fc43a9057769c44e6c3697f74f83a2820422038eb8afbd868b85c6b28a5f",
+      "astFingerprint": "14051bd3ff2dc67e3401e8dfbeb8e03727c9d0925fbb406c4428df744c6e7ec9",
+      "astStatus": "parsed",
+      "createdAt": "2027-01-01T17:33:48.690Z"
+    }
+  ]
+}
