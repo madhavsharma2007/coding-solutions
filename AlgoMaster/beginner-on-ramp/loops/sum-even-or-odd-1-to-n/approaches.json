@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "platform": "AlgoMaster",
+  "problemId": "sum-even-or-odd-1-to-n",
+  "solutions": [
+    {
+      "language": "python",
+      "filename": "solution.py",
+      "approachName": "Approach 4",
+      "exactFingerprint": "6f5ee6aa071c31f27687c2b30017b488b81a8543301c42e907a1a3495993589f",
+      "astFingerprint": "4259aba6d95ef137461e3597138e0f0e5a797bd45ae9ba403e5cb0a17e28beb7",
+      "astStatus": "parsed",
+      "createdAt": "2027-01-01T17:16:14.713Z"
+    }
+  ]
+}
