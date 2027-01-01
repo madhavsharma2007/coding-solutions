@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "platform": "AlgoMaster",
+  "problemId": "prime-number-check",
+  "solutions": [
+    {
+      "language": "python",
+      "filename": "solution.py",
+      "approachName": "Approach 4",
+      "exactFingerprint": "2aee189c64f7071fa5a37cb3d2c49bbed711f61a7f100160f7c25db5958514b7",
+      "astFingerprint": "3b0e1ec045ca8ea00568a663105b7e6beb040c565470f5005b4f49c491188484",
+      "astStatus": "parsed",
+      "createdAt": "2027-01-01T17:56:07.082Z"
+    }
+  ]
+}
